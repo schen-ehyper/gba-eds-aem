@@ -2,8 +2,8 @@
 Your project's description...
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
-- Live: https://main--{repo}--{owner}.aem.live/
+- Preview: https://main--gba-eds-aem--schen-ehyper.aem.page/
+- Live: https://main--gba-eds-aem--schen-ehyper.aem.live/
 
 ## Documentation
 
